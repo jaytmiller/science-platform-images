@@ -37,7 +37,8 @@ FROM mambaorg/micromamba:2.10.0@sha256:e1476182cd40eb1f7c0cfae4adec9bfd78f3d7f05
 
 FROM $ROOT_IMAGE
 
-LABEL maintainer="Jupyter Project <jupyter@googlegroups.com>"
+LABEL maintainer="Science Platforms <dmd_octarine@stsci.edu>"
+
 ARG NB_USER="jovyan"
 ARG NB_UID="1000"
 ARG NB_GID="100"
@@ -53,6 +54,7 @@ USER root
 # docker-stacks-foundation, base-notebook, and minimal-notebook; package
 # metadata comments live in that file)
 ENV DEBIAN_FRONTEND=noninteractive
+
 COPY requirements.apt /tmp/requirements.apt
 RUN apt-get update --yes && \
     # - `apt-get upgrade` is run to patch known vulnerabilities in system packages
