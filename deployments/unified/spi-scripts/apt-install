@@ -1,0 +1,34 @@
+#! /bin/bash
+
+# Standardize how we install apt packages and cleanup after,  make it easy.
+# 1. Install apt packages, without any questions asked
+# 2. Update pacakge metadata before install
+# 3. Remove unneeded files after install
+
+if [ $# == 0 ];  then
+echo "usage: apt-install <packages...>"
+exit 0
+fi
+
+set -eu
+
+PKG_FILES=$*
+
+apt-get update --yes --fix-missing
+apt-get upgrade --yes
+
+for file in $PKG_FILES; do
+
+    perl -pi -e 's/^\s*$//g'  $file # Drop whitespace only lines
+    perl -pi -e 's/#.*$//g'  $file # Drop # and everything after
+
+    PACKAGES=$(cat $file)
+    rm $file
+
+    DEBIAN_FRONTEND=noninteractive apt-get install -f --yes --fix-missing  ${PACKAGES}
+done
+
+apt-get clean
+
+# These dirs are not cached by buildkit as we configure it
+rm -rf /var/lib/apt/lists/* /tmp/* /var/tmp/*
