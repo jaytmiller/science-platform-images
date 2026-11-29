@@ -1,0 +1,8 @@
+#! /bin/bash
+
+# THIS FILE MUST BE SOURCED:
+# $ source env-deactivate ...
+
+source /etc/nb-wrangler.rc
+eval "$(mamba shell hook --shell ${KERNEL_SHELL})"
+${CONDA_VER} deactivate

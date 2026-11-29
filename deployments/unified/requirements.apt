@@ -1,3 +1,7 @@
+# -----------------------------------------------------------------------------
+# Requirements from docker-stacks through mimimal-notebook
+# -----------------------------------------------------------------------------
+
 # Apt package list for the consolidated image, factored out of the Dockerfile.
 # One package per line; "#" starts a comment and blank lines are ignored.
 # The Dockerfile installs everything listed here in a single apt transaction.
@@ -58,3 +62,57 @@ texlive-plain-generic
 
 # Enable clipboard on Linux host systems
 xclip
+
+
+# -----------------------------------------------------------------------------
+# Requirements from STScI common
+# -----------------------------------------------------------------------------
+
+apt-file
+apt-utils
+automake
+build-essential
+ca-certificates
+cmake
+curl
+emacs-nox
+file
+gfortran
+git
+graphviz
+groff
+htop
+jq
+less
+libatk1.0-0t64
+libatlas-base-dev
+libbz2-dev
+libcfitsio-bin
+libcfitsio-dev
+libcurl4-openssl-dev
+libfftw3-dev
+libgtk-3-0t64
+libopenblas-dev
+libtool
+libxcomposite1
+libxdamage1
+libxml2
+libxml2-dev
+libxpa-dev
+libxslt1.1
+libxslt1-dev
+libxt-dev
+locales
+make
+net-tools
+openssl
+rename
+rsync
+ssh
+stress-ng
+sysstat
+tree
+tzdata
+vim
+wget
+zlib1g-dev
