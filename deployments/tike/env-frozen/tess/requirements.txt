@@ -365,7 +365,7 @@ fbpca==1.0
     # via
     #   -r /opt/environments/tess/tess.pip
     #   lightkurve
-filelock==3.18.0
+filelock==4.3.0
     # via
     #   -r /opt/environments/tess/tess.pip
     #   crds
