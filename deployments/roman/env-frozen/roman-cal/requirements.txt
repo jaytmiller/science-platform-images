@@ -444,7 +444,7 @@ fastjsonschema==2.21.2
     # via
     #   -r /opt/environments/roman-cal/roman-cal.pip
     #   nbformat
-filelock==3.20.0
+filelock==4.3.0
     # via
     #   -r /opt/environments/roman-cal/roman-cal.pip
     #   crds
