@@ -1106,7 +1106,7 @@ networkx==3.6.1
     # via
     #   -r /opt/environments/roman-cal/roman-cal.pip
     #   scikit-image
-notebook==7.5.0
+notebook==7.6.3
     # via
     #   -r /opt/common-env/jupyter.pip
     #   -r /opt/environments/roman-cal/roman-cal.pip
